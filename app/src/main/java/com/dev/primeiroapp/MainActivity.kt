@@ -30,7 +30,7 @@ class MainActivity : AppCompatActivity() {
 
         val txtView = findViewById<TextView>(R.id.txtView)
         with(txtView){
-            text = "super sexo anal"
+            text = "Primeiro Txt"
         }
 
     }
